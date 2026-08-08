@@ -10,8 +10,6 @@ A full-stack RAG system for insurance claim triage: a FastAPI backend that parse
 
 ## 🎥 See it in action
 
-*(Add a screen recording at `docs/demo.gif` — upload a document, type a claim, watch the decision appear. This is the single highest-impact thing you can add to this README.)*
-
 **The flow, screen by screen:**
 
 1. **Home** — pick a document type: PDF, Word, or Email
@@ -20,16 +18,16 @@ A full-stack RAG system for insurance claim triage: a FastAPI backend that parse
 
 ```
 ┌───────────────────────────────────────────────┐
-│  Insurance Claim Assistant                     │
+│  Insurance Claim Assistant                    │
 ├───────────────────────────────────────────────┤
 │  📄 Upload PDF   📝 Upload Word   ✉️ Analyze Email │
 ├───────────────────────────────────────────────┤
 │  User query                                    │
 │  ┌─────────────────────────────────────────┐   │
-│  │ 46-year-old male, knee surgery in Pune   │   │
+│  │ 46-year-old male, knee surgery in Pune   │  │
 │  └─────────────────────────────────────────┘   │
 │                          [ Submit ]            │
-│                                                 │
+│                                                │
 │  Matched clauses (top 5, via FAISS)            │
 │  Decision:      Approved                       │
 │  Amount:        ₹50,000                        │
@@ -210,10 +208,4 @@ ClaimAgent_AI/
 4. Push: `git push origin feature/amazing-feature`
 5. Open a Pull Request
 
-## 📄 License
 
-MIT — see [LICENSE](LICENSE) for details.
-
----
-
-**Built for faster, more transparent insurance claim decisions.**
